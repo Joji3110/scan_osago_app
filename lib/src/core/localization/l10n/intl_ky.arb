@@ -1,0 +1,13 @@
+{
+  "recognitionInProgress": "Талдоо жүрүп жатат...",
+  "numberRecognized": "Номер таанылды:",
+  "osagoChecking": "ОСАГОнун текшерилиши...",
+  "osagoExists": "ОСАГО бар",
+  "osagoNotExists": "ОСАГО жок",
+  "error": "Ката",
+  "networkError": "Тор ката",
+  "retry": "Кайталоо",
+  "cameraAccessRequired": "Камерага жеткиликтүүлүк керек",
+  "cameraAccessExplanation": "Номерлерди сканерлөө үчүн тиркеме сиздин камерага жеткиликтүүлүккө муктаж",
+  "goToSettings": "Параметрлерге өтүү"
+}

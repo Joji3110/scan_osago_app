@@ -1,0 +1,20 @@
+{
+  "recognitionInProgress": "Идет распознавание...",
+  "numberRecognized": "Номер распознан: {plate}",
+  "@numberRecognized": {
+    "placeholders": {
+      "plate": {}
+    }
+  },
+  "osagoChecking": "Проверка ОСАГО...",
+  "osagoExists": "ОСАГО есть",
+  "osagoNotExists": "ОСАГО нет",
+  "error": "Ошибка",
+  "networkError": "Ошибка сети",
+  "retry": "Повторить",
+  "scanPaused": "Сканирование на паузе",
+  "plateNotFound": "Номер не в кадре",
+  "cameraAccessRequired": "Доступ к камере необходим",
+  "cameraAccessExplanation": "Чтобы сканировать номера, приложению нужен доступ к вашей камере",
+  "goToSettings": "Перейти в настройки"
+}

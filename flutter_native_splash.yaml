@@ -1,0 +1,12 @@
+flutter_native_splash:
+  color: "#000000"
+
+  image: assets/logo/scanner.png
+
+  # Отдельные настройки для Android 12+
+  android_12:
+    color: "#000000"
+    image: assets/logo/scanner.png
+
+  color_dark: "#121212"
+  image_dark: assets/logo/scanner.png
